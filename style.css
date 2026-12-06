@@ -41,9 +41,11 @@ h1 {
 }
 
 .role {
-  margin: 0.35rem 0 0;
+  margin: 0;
   color: var(--mute);
+  line-height: 1.45;
 }
+.role:first-of-type { margin-top: 0.5rem; }
 
 header {
   padding-bottom: 1.75rem;
