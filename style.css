@@ -95,3 +95,24 @@ footer {
   color: var(--mute);
 }
 footer p { margin: 0; }
+
+/* Trainees list: name on its own line, detail beneath it in muted type. */
+ol.trainees {
+  margin: 0;
+  padding-left: 1.9rem;
+  list-style: decimal;
+}
+ol.trainees li {
+  margin-bottom: 0.9rem;
+  padding-left: 0.2rem;
+}
+ol.trainees li::marker {
+  color: var(--mute);
+  font-size: 0.85em;
+}
+ol.trainees span {
+  display: block;
+  color: var(--mute);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
