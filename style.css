@@ -122,3 +122,11 @@ p.postdocs {
   font-size: 0.9rem;
   line-height: 1.55;
 }
+
+/* Back link above the page title. */
+p.back {
+  margin: 0 0 1.1rem;
+  font-size: 0.86rem;
+}
+p.back a { color: var(--mute); text-decoration: none; }
+p.back a:hover { color: var(--link); text-decoration: underline; }
