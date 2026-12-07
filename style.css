@@ -48,9 +48,26 @@ h1 {
 .role:first-of-type { margin-top: 0.5rem; }
 
 header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.35rem;
   padding-bottom: 1.75rem;
   margin-bottom: 1.75rem;
   border-bottom: 1px solid var(--rule);
+}
+.heading { min-width: 0; }
+
+.portrait {
+  flex: none;
+  width: 116px;
+  height: auto;
+  border-radius: 5px;
+  display: block;
+}
+
+@media (max-width: 30rem) {
+  header { flex-direction: column; gap: 1.1rem; }
+  .portrait { width: 104px; }
 }
 
 h2 {
