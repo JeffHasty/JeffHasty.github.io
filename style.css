@@ -59,7 +59,7 @@ header {
 
 .portrait {
   flex: none;
-  width: 116px;
+  width: 84px;
   height: auto;
   border-radius: 5px;
   display: block;
@@ -67,7 +67,7 @@ header {
 
 @media (max-width: 30rem) {
   header { flex-direction: column; gap: 1.1rem; }
-  .portrait { width: 104px; }
+  .portrait { width: 76px; }
 }
 
 h2 {
