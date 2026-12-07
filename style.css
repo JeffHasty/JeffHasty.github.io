@@ -116,3 +116,8 @@ ol.trainees span {
   font-size: 0.9rem;
   line-height: 1.45;
 }
+ul.trainees {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+ul.trainees li { margin-bottom: 0.9rem; }
